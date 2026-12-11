@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>QUT Student Hub (HiQ Dashboard)</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="auth" class="auth hidden">
+  <h1>QUT Student Hub</h1>
+  <p class="muted">Track your units, 7-point GPA, assessments, timetable, and HECS-HELP in one place.</p>
+  <input id="email" type="email" placeholder="QUT Email (e.g. name@connect.qut.edu.au)">
+  <input id="pw" type="password" placeholder="Password (8+ characters)">
+  <div class="row">
+    <button id="login">Sign in</button>
+    <button id="register" class="ghost">Create student account</button>
+  </div>
+  <p id="autherr" class="err"></p>
+</div>
+
+<div id="app" class="app hidden">
+  <aside>
+    <h2>QUT Student Hub</h2>
+    <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:16px">
+      <button id="autofill" style="background:#00467f">⚡ Load Sample QUT Data</button>
+      <button id="resetapp" class="ghost" style="font-size:12px;padding:6px">Clear All Data</button>
+    </div>
+    <nav id="nav"></nav>
+    <button id="logout" class="ghost small">Sign out</button>
+  </aside>
+  <main>
+    <div id="saved" class="saved"></div>
+    <div id="main"></div>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
